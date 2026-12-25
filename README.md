@@ -14,7 +14,7 @@ The website presents my education, work experience, skills, training, leadership
 - `styles.css`: styling, including dark and light themes
 - `script.js`: mobile navigation, theme preference and the contact form
 - `profile.jpg`: profile photo
-- `resume.pdf`: downloadable resume
+- `Resume.docx.pdf`: downloadable resume
 
 ## Deployment
 

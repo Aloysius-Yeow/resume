@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "title": "Aloysius Yeow — Resume",
+    "description": "Aloysius Yeow Yee Jian — Diploma in Computing (Cybersecurity) student at Nanyang Polytechnic, Singapore. Resume, projects and credentials."
+  },
+  "resumePdf": "Resume.docx.pdf",
+  "hero": {
+    "context": "Diploma in Computing · Cybersecurity · Nanyang Polytechnic",
+    "name": "Aloysius Yeow",
+    "role": "Year 2 student building secure web applications and learning how systems protect access, data, and people.",
+    "body": "I’m Aloysius Yeow Yee Jian. Through coursework and hands-on projects, I work with Flask, SQLite, authentication and role-based access, and I’m currently exploring network security and cloud systems.",
+    "portraitAlt": "Portrait of Aloysius Yeow",
+    "portraitCaption": "Singapore · Graduating April 2028"
+  },
+  "facts": [
+    { "accent": "blue", "label": "School", "value": "Nanyang Polytechnic" },
+    { "accent": "teal", "label": "Programme", "value": "Diploma in Computing (Cybersecurity)" },
+    { "accent": "amber", "label": "Status", "value": "Year 2 · April 2025 – April 2028" },
+    { "accent": "rust", "label": "Focus", "value": "Web apps · Access control · Networks · Cloud" }
+  ],
+  "about": {
+    "heading": "About",
+    "aside": "What I’m interested in, and where I’m heading.",
+    "cards": [
+      {
+        "accent": "blue",
+        "kicker": "01 / Approach",
+        "title": "Ask how it works",
+        "body": "I’m drawn to the logic behind applications: how people sign in, how permissions shape what they can do, and how information is organised."
+      },
+      {
+        "accent": "rust",
+        "kicker": "02 / Beyond the screen",
+        "title": "Look wider",
+        "body": "Current affairs and geopolitics keep me curious about technology’s role in security and society. I’m part of NYP’s Current Affairs and Debating Club."
+      },
+      {
+        "accent": "teal",
+        "kicker": "03 / Next",
+        "title": "Keep building",
+        "body": "I’m growing my foundations in cybersecurity, network security, cloud, and web applications through coursework and hands-on projects."
+      }
+    ],
+    "interests": ["Cybersecurity", "Network security", "Cloud computing", "Web applications", "Current affairs"]
+  },
+  "education": [
+    {
+      "date": "Apr 2025 – Apr 2028",
+      "dateNote": "Expected",
+      "title": "Diploma in Computing — Cybersecurity Specialisation",
+      "meta": "Nanyang Polytechnic · School of Information Technology",
+      "body": "Year 2 of a three-year diploma. Coursework covers web applications, databases, authentication, access control, network security, cloud, and UX.",
+      "note": "Expected graduation: April 2028."
+    },
+    {
+      "date": "2020 – 2024",
+      "dateNote": "",
+      "title": "GCE O-Level examinations",
+      "meta": "Greendale Secondary School",
+      "body": "Completed GCE O-Level examinations; participated in robotics, school leadership, and class projects.",
+      "note": ""
+    }
+  ],
+  "experience": [
+    {
+      "date": "Apr 2025",
+      "dateNote": "Singapore",
+      "title": "Freelance Food Expeditor",
+      "meta": "Singapore National Stadium",
+      "body": "Served customers, took orders, and coordinated with kitchen staff during a rugby event.",
+      "note": ""
+    },
+    {
+      "date": "Feb – Apr 2025",
+      "dateNote": "Changi",
+      "title": "Temporary Worker",
+      "meta": "SATS Ltd.",
+      "body": "Supported meal preparation and packing for Singapore Airlines flights, following hygiene procedures and helping guide new workers.",
+      "note": ""
+    },
+    {
+      "date": "Jan 2025",
+      "dateNote": "Singapore",
+      "title": "Temporary Retail Assistant",
+      "meta": "Retail",
+      "body": "Restocked and arranged products, helped customers locate items, and assisted with deliveries.",
+      "note": ""
+    }
+  ],
+  "skills": [
+    { "label": "Programming", "value": "Python · HTML · CSS" },
+    { "label": "Web development", "value": "Flask · Jinja2" },
+    { "label": "Databases", "value": "SQLite · Relational database concepts" },
+    { "label": "Cybersecurity", "value": "Authentication · Access control · Security risk fundamentals · Network security" },
+    { "label": "Cloud", "value": "AWS Academy training · Cloud application development" },
+    { "label": "Tools", "value": "Autodesk Fusion 360 · Google Docs and Sheets" },
+    { "label": "Languages", "value": "English — Fluent · Chinese — Basic proficiency" }
+  ],
+  "skillsNote": "Skills reflect coursework, training, and project exposure.",
+  "project": {
+    "date": "Oct 2025 – Feb 2026",
+    "title": "Account Management System",
+    "summary": "A web system for administrative staff and mechanics, with role-specific login, account management, and dashboards.",
+    "aside": "Academic group project at Nanyang Polytechnic — shown as project work, not professional experience.",
+    "contributions": [
+      "Designed and built login and account management pages using HTML and CSS.",
+      "Developed dashboard interfaces for administrators and mechanics.",
+      "Contributed to role-based access and administrator password recovery.",
+      "Collaborated with teammates and helped prepare and demonstrate the project."
+    ],
+    "stack": ["HTML", "CSS", "Python", "Flask", "Jinja2", "SQLite"],
+    "learning": "Web workflows, authentication concepts, account recovery, and role-specific permissions.",
+    "diagramCaption": "Role-based access flow",
+    "diagram": {
+      "ariaLabel": "Diagram showing Administrator and Mechanic roles going through login and role checks to separate dashboards, with account management and password recovery for administrators.",
+      "roles": ["Administrator", "Mechanic"],
+      "login": "Login · Flask + SQLite",
+      "check": "Role check",
+      "outcomes": [
+        { "title": "Admin dashboard", "detail": "Account management · Password recovery" },
+        { "title": "Mechanic dashboard", "detail": "Role-specific view" }
+      ]
+    }
+  },
+  "leadership": [
+    {
+      "kicker": "Leadership · 2023 – 2024",
+      "title": "Training IC, Robotics Club",
+      "meta": "Greendale Secondary School",
+      "cardMeta": "Greendale Secondary School · 2023 – 2024",
+      "items": [
+        "Trained junior members in Autodesk Fusion 360 CAD software and prepared learning materials.",
+        "Coordinated with teachers and the EXCO to support CCA activities."
+      ]
+    },
+    {
+      "kicker": "Leadership · 2024",
+      "title": "Class VIA Overall Leader",
+      "meta": "Greendale Secondary School",
+      "cardMeta": "Greendale Secondary School · 2024",
+      "items": [
+        "Led class groups responsible for planting and logistics.",
+        "Coordinated tasks and monitored progress so the class booth was ready on time."
+      ]
+    },
+    {
+      "kicker": "Volunteering · 2024",
+      "title": "Robotics Club Open House Volunteer",
+      "meta": "Greendale Secondary School",
+      "cardMeta": "Greendale Secondary School · 2024",
+      "items": [
+        "Operated the 3D-printing station and explained the club’s activities to prospective students and parents."
+      ]
+    },
+    {
+      "kicker": "CCA · 2025 – 2026",
+      "title": "Current Affairs and Debating Club (CADC)",
+      "meta": "Nanyang Polytechnic",
+      "cardMeta": "Nanyang Polytechnic · 2025 – 2026",
+      "items": [
+        "Took part in both the debating and current affairs wings.",
+        "Joined a learning journey to the Supreme Court of Singapore.",
+        "Represented the CCA in the Singapore Youth Policy Competition."
+      ]
+    },
+    {
+      "kicker": "CCA · Nanyang Polytechnic",
+      "title": "Member, SIT Academic Club",
+      "meta": "Nanyang Polytechnic",
+      "body": "Member of the SIT Academic Club at Nanyang Polytechnic.",
+      "items": []
+    }
+  ],
+  "credentials": {
+    "aside": "Courses, training, and participation records. These are not professional certifications.",
+    "courses": [
+      {
+        "date": "Sep 2026",
+        "title": "Connect and Protect: Networks and Network Security",
+        "issuerKey": "google",
+        "issuer": "Google",
+        "meta": "Coursera · ID NQYNX1X5CDYF",
+        "linkText": "Verify credential",
+        "link": "https://www.coursera.org/account/accomplishments/verify/NQYNX1X5CDYF"
+      },
+      {
+        "date": "Aug 2026",
+        "title": "Play It Safe: Manage Security Risks",
+        "issuerKey": "google",
+        "issuer": "Google",
+        "meta": "Coursera · ID W4L2SWJDBQIX",
+        "linkText": "Verify credential",
+        "link": "https://www.coursera.org/account/accomplishments/verify/W4L2SWJDBQIX"
+      },
+      {
+        "date": "Jun 2026",
+        "title": "Foundations of Cybersecurity",
+        "issuerKey": "google",
+        "issuer": "Google",
+        "meta": "Coursera · ID 7LSEY6IHIEBX",
+        "linkText": "Verify credential",
+        "link": "https://www.coursera.org/account/accomplishments/verify/7LSEY6IHIEBX"
+      },
+      {
+        "date": "Sep 2025",
+        "title": "UX Design Specialization",
+        "issuerKey": "google",
+        "issuer": "Google",
+        "meta": "Coursera · ID E4H48HSHPEMP",
+        "linkText": "Verify credential",
+        "link": "https://www.coursera.org/account/accomplishments/specialization/E4H48HSHPEMP"
+      },
+      {
+        "date": "Aug 2025",
+        "title": "Web Development Fundamentals",
+        "issuerKey": "ibm",
+        "issuer": "IBM",
+        "meta": "Credly",
+        "linkText": "Verify credential",
+        "link": "https://www.credly.com/badges/e69efbdb-3118-43ef-892a-69b0c19994ae/linked_in_profile"
+      },
+      {
+        "date": "Aug 2025",
+        "title": "User Experience Design Fundamentals",
+        "issuerKey": "ibm",
+        "issuer": "IBM",
+        "meta": "Credly · Design research, wireframing, usability",
+        "linkText": "Verify credential",
+        "link": "https://www.credly.com/badges/2be59ea3-19b0-4436-8750-fa0832112326/linked_in_profile"
+      }
+    ],
+    "training": [
+      {
+        "date": "Jul 2026",
+        "title": "Cloud Web Application Builder",
+        "issuerKey": "aws",
+        "issuer": "AWS Academy",
+        "meta": "Graduate training badge · Cloud application development",
+        "linkText": "View badge",
+        "link": "https://www.credly.com/badges/6b7b3605-1af9-471b-b97b-e9a2f1f4abfe/linked_in_profile"
+      },
+      {
+        "date": "Aug 2026",
+        "title": "NYP x AWS Hackathon 2026",
+        "issuerKey": "aws",
+        "issuer": "AWS",
+        "meta": "Certificate of participation · Collaborative technology event",
+        "linkText": "",
+        "link": ""
+      }
+    ],
+    "awards": [
+      { "date": "2024", "title": "NUS Geography Award — Bronze" },
+      { "date": "2023", "title": "Best in Pure Geography Award · Good Progress Award" },
+      { "date": "2023", "title": "POA Financial Literacy Participation Award · Republic Polytechnic" },
+      { "date": "2023", "title": "Understanding Online Business · Temasek Polytechnic" },
+      { "date": "2022", "title": "Young Engineer (Applied Learning) Award · Play@Punggol Participation Certificate" }
+    ]
+  },
+  "contact": {
+    "heading": "Get in touch",
+    "intro": "Interested in my work, studies, or future opportunities? I’d be glad to connect.",
+    "email": "yeowaloysius@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/aloysius-yeow-a73w/",
+    "github": "https://github.com/Alloylovessteel",
+    "formNote": "This opens your email app with a draft; nothing is sent by this website."
+  },
+  "footer": {
+    "identity": "Aloysius Yeow Yee Jian · Singapore",
+    "updated": "Last updated December 2026"
+  }
+}

@@ -10,11 +10,18 @@ The website presents my education, work experience, skills, training, leadership
 
 ## Contents
 
-- `index.html`: page content and structure
-- `styles.css`: styling, including dark and light themes
-- `script.js`: mobile navigation, theme preference and the contact form
+- `index.html`: generated page (do not hand-edit; built from `content.json` and `template.html`)
+- `content.json`: all editable text — About, Education, Experience, Skills, Project, Leadership, Courses, Awards and Contact
+- `template.html`: page layout and metadata placeholders
+- `site-builder.js` / `build.js`: renderer and CLI that generate `index.html` from `content.json`
+- `styles.css`: styling, including dark and light themes and glass surfaces
+- `script.js`: mobile navigation, theme preference, detail pop-ups and the contact form
 - `profile.jpg`: profile photo
 - `Resume.docx.pdf`: downloadable resume
+
+## Editing content
+
+Edit `content.json` and run `node build.js` to regenerate `index.html`, or use the private `resume-cms` admin dashboard, which commits both files together. The design lives in `styles.css`, `script.js` and `template.html`, so content edits cannot break the layout.
 
 ## Deployment
 
